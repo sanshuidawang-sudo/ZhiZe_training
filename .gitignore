@@ -36,6 +36,7 @@ weights/
 *.pth
 *.bin
 *.safetensors
+*.onnx
 
 # ===== Jupyter 缓存、日志 =====
 .ipynb_checkpoints/
