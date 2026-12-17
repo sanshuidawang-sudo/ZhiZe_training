@@ -27,6 +27,7 @@ var/
 .installed.cfg
 *.egg
 *.ultralytics
+runs
 
 # ===== 数据集、大模型权重（重点！超过GitHub限制不提交）=====
 datasets/
