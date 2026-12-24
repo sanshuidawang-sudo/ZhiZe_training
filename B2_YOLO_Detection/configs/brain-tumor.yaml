@@ -1,0 +1,10 @@
+# Brain Tumor 检测数据集配置。
+# 数据来自 Ultralytics 官方：
+# https://github.com/ultralytics/assets/releases/download/v0.0.0/brain-tumor.zip
+
+path: E:/ZhiZe_training/B2_YOLO_Detection/datasets/brain-tumor
+train: images/train
+val: images/val
+
+names:
+  0: tumor
