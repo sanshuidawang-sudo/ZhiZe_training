@@ -5,7 +5,7 @@
     B1_OpenCV_Basics        1
     B2_YOLO_Detection       1
     C1_MNIST_Comparison     1
-    D1_ROS2_Basics          0
+    D1_ROS2_Basics          1
     E1_RL_Overview          0
 
 B1的人脸检测模糊我用的是opencv5.1.0的YuNet,模型下载链接：
